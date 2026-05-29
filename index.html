@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Babi 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+/* ========================= */
+/* GLOBAL */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    font-family:'Poppins',sans-serif;
+    background:#ffd6e7;
+}
+
+/* ========================= */
+/* FLOATING HEARTS */
+/* ========================= */
+
+.hearts{
+    position:absolute;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    z-index:0;
+}
+
+.hearts span{
+    position:absolute;
+    bottom:-100px;
+    color:rgba(255,255,255,0.4);
+    font-size:20px;
+    animation:floatHearts linear infinite;
+}
+
+@keyframes floatHearts{
+
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* ========================= */
+/* PAGE BASE */
+/* ========================= */
+
+.page{
+    position:absolute;
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    transition:1s;
+}
+
+.hidden{
+    opacity:0;
+    pointer-events:none;
+    transform:scale(1.05);
+}
+
+/* ========================= */
+/* PAGE 1 */
+/* ========================= */
+
+#page1{
+    background:
+    linear-gradient(135deg,#ff9ec4,#ff6fa5,#ff4f81);
+
+    color:white;
+}
+
+.introBox{
+    width:90%;
+    max-width:750px;
+    text-align:center;
+    z-index:2;
+    animation:fadeUp 1.2s ease;
+}
+
+.smallText{
+    letter-spacing:8px;
+    font-size:13px;
+    opacity:0.9;
+    margin-bottom:20px;
+}
+
+.mainTitle{
+    font-family:'Great Vibes',cursive;
+    font-size:110px;
+    margin-bottom:10px;
+    text-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.desc{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:40px;
+}
+
+.startBtn{
+    padding:17px 45px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#ff4f81;
+    font-size:18px;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.35s;
+}
+
+.startBtn:hover{
+    transform:scale(1.08);
+}
+
+/* ========================= */
+/* PAGE 2 */
+/* ========================= */
+
+#page2{
+    background:
+    linear-gradient(135deg,#ffd6e7,#ffc2dc,#ffb0d0);
+}
+
+.askBox{
+    width:90%;
+    max-width:760px;
+
+    background:rgba(255,255,255,0.18);
+
+    border:1px solid rgba(255,255,255,0.3);
+
+    backdrop-filter:blur(14px);
+
+    border-radius:35px;
+
+    padding:60px;
+
+    text-align:center;
+
+    box-shadow:0 20px 50px rgba(0,0,0,0.15);
+
+    z-index:2;
+
+    animation:fadeUp 1s ease;
+}
+
+.askTitle{
+    font-family:'Great Vibes',cursive;
+    color:white;
+    font-size:75px;
+    margin-bottom:25px;
+}
+
+.askText{
+    color:white;
+    font-size:21px;
+    line-height:2;
+}
+
+.question{
+    margin-top:35px;
+    font-size:36px;
+    color:white;
+    font-weight:700;
+}
+
+/* ========================= */
+/* BUTTONS */
+/* ========================= */
+
+.btnArea{
+    margin-top:45px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    position:relative;
+    height:120px;
+}
+
+.yesBtn{
+    padding:16px 40px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#ff4f81;
+    font-size:18px;
+    cursor:pointer;
+    font-weight:700;
+    transition:0.3s;
+    z-index:2;
+}
+
+.yesBtn:hover{
+    transform:scale(1.08);
+}
+
+.noBtn{
+    padding:16px 40px;
+    border:none;
+    border-radius:50px;
+    background:#ffe4ef;
+    color:#ff4f81;
+    font-size:18px;
+    cursor:pointer;
+    position:relative;
+    transition:0.2s;
+}
+
+/* ========================= */
+/* PAGE 3 */
+/* ========================= */
+
+#page3{
+    background:
+    radial-gradient(circle at top,#ff9ec4,#ff5f9e,#ff3377);
+
+    color:white;
+}
+
+.yesContainer{
+    text-align:center;
+    z-index:2;
+    animation:zoomIn 1s ease;
+}
+
+.bigHeart{
+    font-size:120px;
+    animation:heartbeat 1.3s infinite;
+}
+
+.yesText{
+    font-size:75px;
+    font-weight:700;
+    margin-top:20px;
+}
+
+.happyText{
+    margin-top:18px;
+    font-size:24px;
+    opacity:0.92;
+}
+
+.continueBtn{
+    margin-top:40px;
+    padding:16px 40px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#ff3377;
+    font-size:18px;
+    cursor:pointer;
+    font-weight:700;
+}
+
+/* ========================= */
+/* PAGE 4 */
+/* ========================= */
+
+#page4{
+    background:
+    linear-gradient(135deg,#ff9ec4,#ff7eb3,#ff5f9e);
+
+    color:white;
+}
+
+.dateBox{
+    width:95%;
+    max-width:1200px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    z-index:2;
+}
+
+.dateTitle{
+    text-align:center;
+    font-size:78px;
+    margin-bottom:55px;
+    font-family:'Great Vibes',cursive;
+}
+
+/* GRID */
+
+.choiceGrid{
+    width:100%;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+/* CARD */
+
+.card{
+    min-height:230px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    background:rgba(255,255,255,0.15);
+
+    border:1px solid rgba(255,255,255,0.25);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:30px;
+
+    padding:30px;
+
+    cursor:pointer;
+
+    transition:0.35s;
+}
+
+.card:hover{
+
+    transform:
+    translateY(-10px)
+    scale(1.03);
+
+    background:rgba(255,255,255,0.25);
+
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+.card h2{
+    font-size:34px;
+    line-height:1.5;
+}
+
+/* ========================= */
+/* PAGE 5 */
+/* ========================= */
+
+#page5{
+    background:
+    linear-gradient(135deg,#ff7eb3,#ff5f9e,#ff3377);
+
+    color:white;
+}
+
+.finalBox{
+    width:90%;
+    max-width:700px;
+    text-align:center;
+    z-index:2;
+    animation:fadeUp 1s ease;
+}
+
+.finalTitle{
+    font-size:90px;
+    font-family:'Great Vibes',cursive;
+    margin-bottom:20px;
+}
+
+.finalCard{
+
+    margin-top:20px;
+
+    background:rgba(255,255,255,0.15);
+
+    border:1px solid rgba(255,255,255,0.25);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:30px;
+
+    padding:45px;
+
+    box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+.finalEmoji{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.finalMessage{
+    font-size:30px;
+    line-height:1.8;
+    font-weight:600;
+}
+
+.finalMini{
+    margin-top:25px;
+    opacity:0.85;
+    font-size:16px;
+    letter-spacing:3px;
+    text-transform:uppercase;
+}
+
+/* ========================= */
+/* ANIMATIONS */
+/* ========================= */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes zoomIn{
+
+    from{
+        opacity:0;
+        transform:scale(0.7);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+@keyframes heartbeat{
+
+    0%{
+        transform:scale(1);
+    }
+
+    25%{
+        transform:scale(1.1);
+    }
+
+    50%{
+        transform:scale(1);
+    }
+
+    75%{
+        transform:scale(1.1);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:900px){
+
+    .choiceGrid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .mainTitle{
+        font-size:80px;
+    }
+
+    .dateTitle{
+        font-size:60px;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .choiceGrid{
+        grid-template-columns:1fr;
+    }
+
+    .mainTitle{
+        font-size:65px;
+    }
+
+    .askBox{
+        padding:40px 25px;
+    }
+
+    .yesText{
+        font-size:55px;
+    }
+
+    .dateTitle{
+        font-size:48px;
+    }
+
+    .finalTitle{
+        font-size:60px;
+    }
+
+    .finalMessage{
+        font-size:22px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- FLOATING HEARTS -->
+
+<div class="hearts">
+
+<span style="left:5%; animation-duration:9s;">💖</span>
+<span style="left:15%; animation-duration:12s;">💕</span>
+<span style="left:25%; animation-duration:10s;">💗</span>
+<span style="left:35%; animation-duration:14s;">💞</span>
+<span style="left:45%; animation-duration:11s;">💖</span>
+<span style="left:55%; animation-duration:13s;">💕</span>
+<span style="left:65%; animation-duration:10s;">💗</span>
+<span style="left:75%; animation-duration:15s;">💞</span>
+<span style="left:85%; animation-duration:12s;">💖</span>
+<span style="left:95%; animation-duration:9s;">💕</span>
+
+</div>
+
+<!-- PAGE 1 -->
+
+<section class="page" id="page1">
+
+<div class="introBox">
+
+<div class="smallText">
+I love youuu✨
+</div>
+
+<div class="mainTitle">
+For My Babi💖
+</div>
+
+<div class="desc">
+just open this first 😌
+</div>
+
+<button class="startBtn"
+onclick="nextPage('page1','page2')">
+
+Open ✨
+
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 2 -->
+
+<section class="page hidden" id="page2">
+
+<div class="askBox">
+
+<div class="askTitle">
+ano tara?
+</div>
+
+<div class="askText">
+
+Alam mo kawawa naman ako
+<br>
+
+sana mag tagaytay tayo
+<br>
+
+payag kana, payag nako
+<br>
+
+Kain tayo after, tas kainin kita
+<br>
+
+ano jey?
+
+<div class="question">
+tara tagaytay?
+</div>
+
+</div>
+
+<div class="btnArea">
+
+<button class="yesBtn"
+onclick="yesPage()">
+
+Tara💖
+
+</button>
+
+<button class="noBtn"
+id="noBtn">
+
+No!
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PAGE 3 -->
+
+<section class="page hidden" id="page3">
+
+<div class="yesContainer">
+
+<div class="bigHeart">
+💖
+</div>
+
+<div class="yesText">
+SARAPPPPPPP
+</div>
+
+<div class="happyText">
+Pa kiss nga😌
+</div>
+
+<button class="continueBtn"
+onclick="nextPage('page3','page4')">
+
+Continue ✨
+
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 4 -->
+
+<section class="page hidden" id="page4">
+
+<div class="dateBox">
+
+<div class="dateTitle">
+What Should We Eat? 🍴
+</div>
+
+<div class="choiceGrid">
+
+<div class="card"
+onclick="finalPage(`McDonald's 🍟`)">
+
+<h2>🍟 McDo</h2>
+
+</div>
+
+<div class="card"
+onclick="finalPage(`Jollibee 🍗`)">
+
+<h2>🍗 Jollibee</h2>
+
+</div>
+
+<div class="card"
+onclick="finalPage(`Mang Inasal 🍚`)">
+
+<h2>🍚 Mang Inasal</h2>
+
+</div>
+
+<div class="card"
+onclick="finalPage(`Frappe ☕`)">
+
+<h2>☕ Frappe</h2>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PAGE 5 -->
+
+<section class="page hidden" id="page5">
+
+<div class="finalBox">
+
+<div class="finalTitle">
+Sundate 💖
+</div>
+
+<div class="finalCard">
+
+<div class="finalEmoji">
+🌸✨💕
+</div>
+
+<div class="finalMessage"
+id="finalText">
+
+</div>
+
+<div class="finalMini">
+tagaytay date secured 😌
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+/* PAGE SWITCH */
+
+function nextPage(current,next){
+
+document.getElementById(current)
+.classList.add("hidden");
+
+setTimeout(()=>{
+
+document.getElementById(next)
+.classList.remove("hidden");
+
+},500);
+}
+
+/* YES PAGE */
+
+function yesPage(){
+
+nextPage('page2','page3');
+
+confetti();
+}
+
+/* FINAL PAGE */
+
+function finalPage(food){
+
+nextPage('page4','page5');
+
+document.getElementById("finalText")
+.innerHTML=
+`
+Yeheyyyy 🥹💖
+
+<br>
+
+${food}
+
+<br>
+
+tas kainin kita after 😌
+`;
+}
+
+/* RUNAWAY BUTTON */
+
+const noBtn=document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover",()=>{
+
+const x=Math.random()*250-125;
+
+const y=Math.random()*80-40;
+
+noBtn.style.transform=
+`translate(${x}px,${y}px)`;
+
+});
+
+/* CONFETTI */
+
+function confetti(){
+
+for(let i=0;i<120;i++){
+
+const conf=document.createElement("div");
+
+conf.style.position="fixed";
+
+conf.style.width="10px";
+
+conf.style.height="10px";
+
+conf.style.borderRadius="50%";
+
+conf.style.background=
+`hsl(${Math.random()*360},100%,70%)`;
+
+conf.style.left=Math.random()*100+"vw";
+
+conf.style.top="-10px";
+
+document.body.appendChild(conf);
+
+const anim=conf.animate([
+{
+transform:'translateY(0) rotate(0deg)'
+},
+{
+transform:'translateY(110vh) rotate(720deg)'
+}
+],{
+duration:Math.random()*3000+2000,
+easing:'linear'
+});
+
+anim.onfinish=()=>{
+conf.remove();
+};
+
+}
+}
+
+</script>
+
+</body>
+</html>
